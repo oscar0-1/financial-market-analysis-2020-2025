@@ -81,3 +81,24 @@ This project demonstrates the application of spreadsheet-based data analytics to
 ## Detailed Methodology
 
 For a detailed explanation of the calculations, spreadsheet formulas, statistical techniques and validation procedures used in this project, see the [Analytical Methodology](methodology.md).
+## Dashboard Visualization
+
+### Financial Performance Overview
+
+![Financial Performance Overview](dashboard-overview.png)
+
+### Risk and Return Analysis
+
+![Risk and Return Analysis](risk-return-analysis.png)
+
+### Key Findings and Insights
+
+![Key Findings](key-findings.png)
+
+### Conclusion
+
+![Conclusion](conclusion.png)
+
+### Analytical Limitations
+
+![Analytical Limitations](limitations.png)
