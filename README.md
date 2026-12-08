@@ -78,3 +78,6 @@ Original and cleaned third-party datasets are not publicly redistributed in this
 The analysis supports the initial hypothesis that Bitcoin would generate the highest return and exhibit the highest volatility. Gold demonstrated the strongest historical return-to-risk ratio during the study period.
 
 This project demonstrates the application of spreadsheet-based data analytics to real-world financial market data.
+## Detailed Methodology
+
+For a detailed explanation of the calculations, spreadsheet formulas, statistical techniques and validation procedures used in this project, see the [Analytical Methodology](methodology.md).
